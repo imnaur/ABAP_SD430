@@ -1,0 +1,7 @@
+@Metadata.layer: #CUSTOMER
+annotate view Z05CUSTOMERS_C with
+{
+  @EndUserText.label: 'City'
+  @EndUserText.quickInfo: 'Customer city'
+  City;
+}

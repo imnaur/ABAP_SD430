@@ -1,0 +1,15 @@
+@EndUserText.label: 'Access Control for postcodes'
+@MappingRole: true
+define role Z05_ACCESS_C_POSTC {
+    grant 
+        select
+            on
+                Z05CUSTOMERS_R
+                where
+//                where Postcode = '644527'; or
+//                    where postcode like '85%';
+
+//              need to have a role in BTP
+                     ( postcode ) = aspect pfcg_auth(Z05POSTC, Z05POSTC, ACTVT = '03');
+                      
+}

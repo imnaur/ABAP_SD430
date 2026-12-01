@@ -1,0 +1,12 @@
+@EndUserText.label: 'Übung 17'
+@MappingRole: true
+define role Z05_DEPMENT_ACONTROL_P {
+    grant
+        select
+            on
+                Z05_C_DEPARTMENTQUERY
+                    where
+                        inheriting conditions from entity Z05_R_Department;
+                        
+}
+//better is to rename to Z05_C_DEPARTMENTQUERY - but okay...
